@@ -9,7 +9,7 @@
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-node": "next",
-		"@sveltejs/adapter-static": "^1.0.0-next.17",
+		"@sveltejs/adapter-static": "^3.0.11",
 		"@sveltejs/kit": "next",
 		"dayjs": "^1.10.4",
 		"js-yaml": "^3.14.1",
