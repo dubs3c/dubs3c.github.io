@@ -20,8 +20,8 @@
 		"remark-parse": "^9.0.0",
 		"remark-rehype": "^8.0.0",
 		"sass": "^1.0.0",
-		"svelte": "^3.49.0",
-		"svelte-preprocess": "^4.0.0",
+		"svelte": "^5.63.0",
+		"svelte-preprocess": "^6.0.6",
 		"to-vfile": "^6.1.0",
 		"unified": "^9.2.1",
 		"vite": "^2.9.13"
